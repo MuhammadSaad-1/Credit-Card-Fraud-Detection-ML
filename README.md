@@ -10,7 +10,7 @@ The root directory contains the following important folders and files:
 
 * **`Code/`**: Contains the Jupyter Notebook (`Main_code_file.ipynb`) where all the data processing, exploratory data analysis, feature engineering, and data balancing steps are executed.
 * **`Dataset/`**: This folder contains the raw dataset. The notebook specifically expects the dataset to be located at `../Dataset/fraudTrain.csv/fraudTrain.csv`.
-* **Project Proposals**: The root directory also contains Word documents (`.docx`) detailing the initial project proposals and requirements.
+* **Reports**: The root directory also contains Word documents (`.docx`) detailing the project progress step by step.
 
 ## Prerequisites
 
@@ -33,7 +33,7 @@ pip install pandas numpy matplotlib seaborn scikit-learn imbalanced-learn
 2. **Open Terminal**: Open your terminal or command prompt.
 3. **Navigate to the Code Directory**:
    ```bash
-   cd "E:\Internship 2026\Code"
+   cd "\Code"
    ```
 4. **Launch Jupyter**: Start your Jupyter Notebook environment:
    ```bash
