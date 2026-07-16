@@ -9,7 +9,7 @@ Kaggle; Credit Card Transactions Fraud Detection Dataset by Kartik Shenoy
 The root directory contains the following important folders and files:
 
 * **`Code/`**: Contains the Jupyter Notebook (`Main_code_file.ipynb`) where all the data processing, exploratory data analysis, feature engineering, and data balancing steps are executed.
-* **Reports**: The root directory also contains Word documents (`.docx`) detailing the project progress step by step.
+* **Reports**: The root directory also contains a Word documents folder and a PDF folder containing the project progress step by step.
 
 ## Prerequisites
 
