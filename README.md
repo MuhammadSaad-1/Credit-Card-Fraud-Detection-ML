@@ -9,7 +9,6 @@ Kaggle; Credit Card Transactions Fraud Detection Dataset by Kartik Shenoy
 The root directory contains the following important folders and files:
 
 * **`Code/`**: Contains the Jupyter Notebook (`Main_code_file.ipynb`) where all the data processing, exploratory data analysis, feature engineering, and data balancing steps are executed.
-* **`Dataset/`**: This folder contains the raw dataset. The notebook specifically expects the dataset to be located at `../Dataset/fraudTrain.csv/fraudTrain.csv`.
 * **Reports**: The root directory also contains Word documents (`.docx`) detailing the project progress step by step.
 
 ## Prerequisites
@@ -29,11 +28,11 @@ pip install pandas numpy matplotlib seaborn scikit-learn imbalanced-learn
 
 ## How to Run the Notebook
 
-1. **Verify Dataset**: Ensure that the Kaggle "Credit Card Transactions Fraud Detection Dataset" is downloaded and extracted inside the `Dataset` folder so that the path `Dataset/fraudTrain.csv/fraudTrain.csv` is valid.
+1. **Download Dataset**: Download the Kaggle "Credit Card Transactions Fraud Detection Dataset" and place it in a local `Dataset` folder (e.g. `Dataset/fraudTrain.csv/fraudTrain.csv` relative to the project root).
 2. **Open Terminal**: Open your terminal or command prompt.
 3. **Navigate to the Code Directory**:
    ```bash
-   cd "\Code"
+   cd Code
    ```
 4. **Launch Jupyter**: Start your Jupyter Notebook environment:
    ```bash
